@@ -1,0 +1,47 @@
+.task-list-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.list-header h1 {
+  font-size: 2rem;
+  color: #1a202c;
+  margin: 0;
+}
+
+.add-btn {
+  background: #4299e1;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background: #3182ce;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 0;
+  color: #a0aec0;
+}
+
+.empty-state div {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}

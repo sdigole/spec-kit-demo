@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+*.log
+.env*
+target/
+*.class
+*.jar
+.gradle/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/

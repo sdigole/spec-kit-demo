@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] Does the architecture maintain clear frontend/backend boundaries?
+- [ ] Is the backend strictly layered (Controller -> Service -> Repository)?
+- [ ] Is the frontend component-based (React)?
+- [ ] Are TDD requirements identified for critical modules?
+- [ ] Is the solution simple, maintainable, and free of over-engineering?
+- [ ] Are automated linting/formatting checks (e.g. Checkstyle, ESLint, Prettier) established?
 
 ## Project Structure
 
