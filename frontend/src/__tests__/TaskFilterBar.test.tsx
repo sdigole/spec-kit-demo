@@ -13,7 +13,7 @@ describe('TaskFilterBar', () => {
         priorityFilter=""
         onStatusChange={mockOnStatusChange}
         onPriorityChange={mockOnPriorityChange}
-      />
+      />,
     );
 
     const statusSelect = screen.getByLabelText(/Status:/i);
@@ -29,7 +29,7 @@ describe('TaskFilterBar', () => {
         priorityFilter=""
         onStatusChange={mockOnStatusChange}
         onPriorityChange={mockOnPriorityChange}
-      />
+      />,
     );
 
     const prioritySelect = screen.getByLabelText(/Priority:/i);

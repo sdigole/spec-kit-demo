@@ -11,10 +11,14 @@ interface TaskItemProps {
 const TaskItem: React.FC<TaskItemProps> = ({ task, onEdit, onDelete }) => {
   const getStatusClass = (status: string) => {
     switch (status) {
-      case 'Pending': return 'status-pending';
-      case 'In Progress': return 'status-in-progress';
-      case 'Completed': return 'status-completed';
-      default: return '';
+      case 'Pending':
+        return 'status-pending';
+      case 'In Progress':
+        return 'status-in-progress';
+      case 'Completed':
+        return 'status-completed';
+      default:
+        return '';
     }
   };
 
@@ -28,18 +32,32 @@ const TaskItem: React.FC<TaskItemProps> = ({ task, onEdit, onDelete }) => {
     <div className="task-item">
       <div className="task-info">
         <div className="task-title">{task.title}</div>
-        {task.description && <div className="task-description">{task.description}</div>}
+        {task.description && (
+          <div className="task-description">{task.description}</div>
+        )}
         <div className="task-meta">
-          <span className={`badge ${getStatusClass(task.status)}`}>{task.status}</span>
-          <span className={getPriorityClass(task.priority)}>Priority: {task.priority}</span>
+          <span className={`badge ${getStatusClass(task.status)}`}>
+            {task.status}
+          </span>
+          <span className={getPriorityClass(task.priority)}>
+            Priority: {task.priority}
+          </span>
           <span>Due: {new Date(task.dueDate).toLocaleDateString()}</span>
         </div>
       </div>
       <div className="task-actions">
-        <button className="icon-btn edit-icon" onClick={() => onEdit(task)} title="Edit Task">
+        <button
+          className="icon-btn edit-icon"
+          onClick={() => onEdit(task)}
+          title="Edit Task"
+        >
           ✎
         </button>
-        <button className="icon-btn delete-icon" onClick={() => task.id && onDelete(task.id)} title="Delete Task">
+        <button
+          className="icon-btn delete-icon"
+          onClick={() => task.id && onDelete(task.id)}
+          title="Delete Task"
+        >
           🗑
         </button>
       </div>

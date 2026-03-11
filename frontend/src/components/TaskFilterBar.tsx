@@ -17,8 +17,12 @@ const TaskFilterBar: React.FC<TaskFilterBarProps> = ({
   return (
     <div className="filter-bar">
       <div className="filter-group">
-        <label>Status:</label>
-        <select value={statusFilter} onChange={(e) => onStatusChange(e.target.value)}>
+        <label htmlFor="status-filter">Status:</label>
+        <select
+          id="status-filter"
+          value={statusFilter}
+          onChange={(e) => onStatusChange(e.target.value)}
+        >
           <option value="">All</option>
           <option value="Pending">Pending</option>
           <option value="In Progress">In Progress</option>
@@ -27,10 +31,13 @@ const TaskFilterBar: React.FC<TaskFilterBarProps> = ({
       </div>
 
       <div className="filter-group">
-        <label>Priority:</label>
-        <select 
-          value={priorityFilter} 
-          onChange={(e) => onPriorityChange(e.target.value ? parseInt(e.target.value) : '')}
+        <label htmlFor="priority-filter">Priority:</label>
+        <select
+          id="priority-filter"
+          value={priorityFilter}
+          onChange={(e) =>
+            onPriorityChange(e.target.value ? parseInt(e.target.value) : '')
+          }
         >
           <option value="">All</option>
           <option value="1">1 (Low)</option>

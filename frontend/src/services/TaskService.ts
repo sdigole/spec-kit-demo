@@ -14,8 +14,10 @@ const TaskService = {
     const params = new URLSearchParams();
     if (status) params.append('status', status);
     if (priority) params.append('priority', priority.toString());
-    
-    const response = await apiClient.get<Task[]>('/api/tasks?' + params.toString());
+
+    const response = await apiClient.get<Task[]>(
+      '/api/tasks?' + params.toString(),
+    );
     return response.data;
   },
 
@@ -32,7 +34,7 @@ const TaskService = {
   deleteTask: async (id: number) => {
     const response = await apiClient.delete(`/api/tasks/${id}`);
     return response.data;
-  }
+  },
 };
 
 export default TaskService;

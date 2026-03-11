@@ -1,5 +1,5 @@
-import TaskList from './components/TaskList'
-import './App.css'
+import TaskList from './components/TaskList';
+import './App.css';
 
 function App() {
   return (
@@ -8,7 +8,7 @@ function App() {
         <TaskList />
       </main>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;

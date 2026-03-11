@@ -14,12 +14,15 @@ apiClient.interceptors.response.use(
     // Standard RFC 7807 error processing could be added here
     const { response } = error;
     if (response && response.data) {
-      console.error('API Error:', response.data.detail || response.data.title || 'Unknown error');
+      console.error(
+        'API Error:',
+        response.data.detail || response.data.title || 'Unknown error',
+      );
     } else {
       console.error('Network Error:', error.message);
     }
     return Promise.reject(error);
-  }
+  },
 );
 
 export default apiClient;
